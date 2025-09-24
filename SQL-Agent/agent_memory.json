@@ -1,0 +1,154 @@
+{
+  "tables": {
+    "employers": [
+      "id",
+      "name",
+      "age",
+      "email",
+      "contact"
+    ],
+    "jobs": [
+      "id",
+      "name",
+      "company"
+    ],
+    "salary": [
+      "id",
+      "employer_id",
+      "employer_name",
+      "ctc"
+    ]
+  },
+  "history": [
+    {
+      "timestamp": "2025-04-19T23:54:50.589035",
+      "user_input": "create a table called employeers with name, id, age, email, contact",
+      "sql_query": "-- Failed to generate SQL: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate"
+    },
+    {
+      "timestamp": "2025-04-19T23:56:47.278949",
+      "user_input": "create a table called employers with name, id , age, email, contact",
+      "sql_query": "-- Failed to generate SQL: Ollama call failed with status code 404. Maybe your model is not found and you should pull the model with `ollama pull llama2`."
+    },
+    {
+      "timestamp": "2025-04-19T23:57:45.012781",
+      "user_input": "create a table called employers with name, id , age, email, contact",
+      "sql_query": "-- Failed to generate SQL: Ollama call failed with status code 404. Maybe your model is not found and you should pull the model with `ollama pull llama2`."
+    },
+    {
+      "timestamp": "2025-04-19T23:58:10.843518",
+      "user_input": "create a table called employers with name, id , age, email, contact",
+      "sql_query": "-- Failed to generate SQL: Ollama call failed with status code 500. Details: {\"error\":\"model requires more system memory (3.5 GiB) than is available (1.4 GiB)\"}"
+    },
+    {
+      "timestamp": "2025-04-20T00:01:27.693787",
+      "user_input": "create a table called employers with name, id , age, email, contact",
+      "sql_query": "-- Failed to generate SQL: Ollama call failed with status code 400. Details: {\"error\":\"\\\"mxbai-embed-large:latest\\\" does not support generate\"}"
+    },
+    {
+      "timestamp": "2025-04-20T00:01:57.962734",
+      "user_input": "create a table called employers with name, id , age, email, contact",
+      "sql_query": "-- Failed to generate SQL: Ollama call failed with status code 500. Details: {\"error\":\"model requires more system memory (3.5 GiB) than is available (2.3 GiB)\"}"
+    },
+    {
+      "timestamp": "2025-04-20T00:05:42.669970",
+      "user_input": "create a table called employers with name, id , age, email, contact",
+      "sql_query": "CREATE TABLE employers (\n    id INT PRIMARY KEY,\n    name VARCHAR(255) NOT NULL,\n    age INT NOT NULL,\n    email VARCHAR(255) UNIQUE NOT NULL,\n    contact VARCHAR(20)\n);"
+    },
+    {
+      "timestamp": "2025-04-20T00:06:44.803861",
+      "user_input": "Insert a new employer with id 1, name John Doe, age 35, email john.doe@example.com, and contact 9876543210",
+      "sql_query": "INSERT INTO employers (id, name, age, email, contact)\nVALUES (1, 'John Doe', 35, 'john.doe@example.com', 9876543210);"
+    },
+    {
+      "timestamp": "2025-04-20T00:07:25.249498",
+      "user_input": "list the values in the table",
+      "sql_query": "SELECT * FROM employers;"
+    },
+    {
+      "timestamp": "2025-04-20T00:09:01.673589",
+      "user_input": "extract the name from the emoplyers table where the age is 35",
+      "sql_query": "SELECT name FROM employers WHERE age = 35;"
+    },
+    {
+      "timestamp": "2025-04-20T00:15:02.907437",
+      "user_input": "there is table called employers in the database extract all the details from the table",
+      "sql_query": "SELECT * FROM employers;"
+    },
+    {
+      "timestamp": "2025-04-20T00:28:03.569079",
+      "user_input": "create a table called employers with name, id ,age, email, contact",
+      "sql_query": "CREATE TABLE employers (\n    id INT PRIMARY KEY,\n    name VARCHAR(255) NOT NULL,\n    age INT NOT NULL,\n    email VARCHAR(255) UNIQUE NOT NULL,\n    contact VARCHAR(20) \n);"
+    },
+    {
+      "timestamp": "2025-04-20T00:28:46.164152",
+      "user_input": "insert a new employer with id 1, name Alice, age 30, email alice@example.com, contact 1234567890",
+      "sql_query": "INSERT INTO employers (id, name, age, email, contact)\nVALUES (1, 'Alice', 30, 'alice@example.com', 1234567890);"
+    },
+    {
+      "timestamp": "2025-04-20T00:31:36.051479",
+      "user_input": "Insert five employers:1. Steven, 23, stev@example.com, 212367890 2. Bob Smith, 42, bob.smith@example.com, 98765432103. Charlie Davis, 28, charlie.d@example.com, 91234567894. Diana Lee, 35, diana.lee@example.com, 80123456785. Edward Brown, 50, edward.brown@example.com, 7567894321",
+      "sql_query": "INSERT INTO employers (name, age, email, contact)\nVALUES \n('Steven', 23, 'stev@example.com', 212367890),\n('Bob Smith', 42, 'bob.smith@example.com', 98765432103),\n('Charlie Davis', 28, 'charlie.d@example.com', 91234567894),\n('Diana Lee', 35, 'diana.lee@example.com', 80123456785),\n('Edward Brown', 50, 'edward.brown@example.com', 7567894321);"
+    },
+    {
+      "timestamp": "2025-04-20T00:32:11.550318",
+      "user_input": "show the details in the table employers",
+      "sql_query": "SELECT * \nFROM employers;"
+    },
+    {
+      "timestamp": "2025-04-20T00:33:55.617979",
+      "user_input": "select only the employess whose age is less than 30",
+      "sql_query": "SELECT *\nFROM employers\nWHERE age < 30;"
+    },
+    {
+      "timestamp": "2025-04-20T00:42:18.165916",
+      "user_input": "display all the content in the employers table",
+      "sql_query": "SELECT * FROM employers;"
+    },
+    {
+      "timestamp": "2025-04-20T00:43:38.431452",
+      "user_input": "create a new table that have the name, job company ",
+      "sql_query": "CREATE TABLE jobs (\n  id INT PRIMARY KEY,\n  name VARCHAR(255) NOT NULL,\n  company VARCHAR(255) NOT NULL\n);"
+    },
+    {
+      "timestamp": "2025-04-20T00:47:28.216946",
+      "user_input": "Insert five entries into the jobs table: 1. Alice works at Google   2. Bob Smith works at Google   3. Charlie Davis works at Google   4. Diana Lee works at Apple   5. Edward Brown works at Netflix",
+      "sql_query": "INSERT INTO jobs (name, company)\nVALUES \n('Alice', 'Google'),\n('Bob Smith', 'Google'),\n('Charlie Davis', 'Google'),\n('Diana Lee', 'Apple'),\n('Edward Brown', 'Netflix');"
+    },
+    {
+      "timestamp": "2025-04-20T10:40:16.234688",
+      "user_input": "return the employers table data",
+      "sql_query": "SELECT * FROM employers;"
+    },
+    {
+      "timestamp": "2025-04-20T10:41:05.835335",
+      "user_input": "return the employer whose age is less than 30",
+      "sql_query": "SELECT *\nFROM employers\nWHERE age < 30;"
+    },
+    {
+      "timestamp": "2025-04-20T10:42:13.586661",
+      "user_input": "return the employer whose contact ends with 90 the contact value will be in integer",
+      "sql_query": "SELECT *\nFROM employers\nWHERE contact LIKE '%90';"
+    },
+    {
+      "timestamp": "2025-04-20T10:47:01.265047",
+      "user_input": "how many employ are there in the table",
+      "sql_query": "SELECT COUNT(*) FROM employers;"
+    },
+    {
+      "timestamp": "2025-04-20T11:58:35.875040",
+      "user_input": "create table called salary and have  the employers id and name with the ctc they have ",
+      "sql_query": "CREATE TABLE salary (\n    id INT NOT NULL,\n    employer_id INT NOT NULL,\n    employer_name VARCHAR(255) NOT NULL,\n    ctc DECIMAL(10, 2) NOT NULL,\n    PRIMARY KEY (id),\n    FOREIGN KEY (employer_id) REFERENCES employers(id)\n);"
+    },
+    {
+      "timestamp": "2025-04-20T11:59:20.494523",
+      "user_input": "insert values of your own and 5 rows",
+      "sql_query": "INSERT INTO employers (id, name, age, email, contact)\nVALUES \n(7, 'John Doe', 35, 'john.doe@example.com', '1234567890'),\n(8, 'Jane Smith', 30, 'jane.smith@example.com', '0987654321'),\n(9, 'Bob Johnson', 40, 'bob.johnson@example.com', '5551234567'),\n(10, 'Alice Williams', 28, 'alice.williams@example.com', '6543210987'),\n(11, 'Mike Davis', 32, 'mike.davis@example.com', '9876543210');"
+    },
+    {
+      "timestamp": "2025-04-20T12:01:28.460135",
+      "user_input": "now return the name ag email and the salry of the employers and salary table as a named company details",
+      "sql_query": "SELECT \n    e.name, \n    e.email, \n    s.ctc AS salary,\n    j.company AS company_name\nFROM \n    employers e\nJOIN \n    jobs j ON e.contact = j.id\nJOIN \n    salary s ON e.id = s.employer_id;"
+    }
+  ]
+}
